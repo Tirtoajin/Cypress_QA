@@ -1,0 +1,14 @@
+{
+  "name": "cypress_qa",
+  "version": "1.0.0",
+  "description": "Cypress QA",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open"
+  },
+  "author": "Aji",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.5.0"
+  }
+}
